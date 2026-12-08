@@ -129,7 +129,7 @@ HR 端：上传候选人简历及招聘岗位 JD，获取候选人信息与岗�
 ## 05. 在线演示
 
 项目体验地址：
-<https://sage-resume-match-sj.silverybluebird18.chatgpt.site/>
+<https://resume-match-sj.pages.dev/>
 演示内容包括首页及身份选择、简历上传与 JD 输入、AI 简历解析与岗位匹配、专业专项能力评价，以及分析报告展示。
 
 ### 三页设计原型
